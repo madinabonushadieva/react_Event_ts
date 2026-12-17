@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: #f4f3fb;
+  color: #1c1b29;
+}
+
+.app {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 16px 64px;
+}
+
+.app h1 {
+  text-align: center;
+  color: #1d4ed8;
+}
+
+.group-title {
+  margin: 32px 0 12px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 18px;
+}
+
+.group-change { background: #2563eb; }
+.group-submit { background: #7c3aed; }
+.group-mouse { background: #059669; }
+.group-keyboard { background: #d97706; }
+.group-focus { background: #db2777; }
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(29, 78, 216, 0.08);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #1c1b29;
+  font-size: 18px;
+}
+
+input,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+  outline: none;
+}
+
+textarea {
+  height: 110px;
+  resize: vertical;
+}
+
+button {
+  padding: 8px 14px;
+  margin: 4px 6px 4px 0;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin: 6px 0;
+}
+
+.hint {
+  color: #2563eb;
+  font-size: 14px;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+.counter {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.counter.over {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+.count-value {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 8px 0;
+}
+
+.product-card {
+  width: 240px;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #fff;
+  transition: box-shadow 0.2s;
+}
+
+.product-card.hovered {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.product-card .price {
+  font-weight: 700;
+  color: #059669;
+}
+
+.product-card .slot {
+  min-height: 44px;
+}
